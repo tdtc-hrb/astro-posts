@@ -2,22 +2,11 @@
 layout: ../../layouts/MarkdownPostLayout.astro
 title: "ODBC1 - MFC"
 description: "Begin ODBC"
-date: 2026-09-19
+date: 2026-12-07
 author: xiaobin
 tags: ["Microsoft Foundation Class"]
 ---
-- ODBC Internal version
-- ODBC Internal Protocol
-
-### ODBC Internal version
-|name|ver|file|
-|-|-|-|
-|Administrator|10.0.17763.1|odbccp32.dll|
-|Control Panel Startup|10.0.17763.1|odbcad32.dll|
-|Cursor Library|10.0.17763.1|odbccr32.dll|
-|Driver Manager|10.0.17763.1|odbc32.dll|
-|Localized Resource DLL|10.0.17763.1|odbcint.dll|
-|Unicode Cursor Library|10.0.17763.1|odbccu32.dll|
+Real-world testing on Windows 10 version 1809: Unable to find SQL Server 2000 on the virtual machine.
 
 ## Protocol
 - TLS
